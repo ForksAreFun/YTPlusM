@@ -257,6 +257,7 @@ Updated YTPlus from 6.0b2 to 6.0 stable (this should fix many of the issues you 
 
 <details><summary><strong>3.1 (November 28 2026)</strong></summary>
 Updated YTPlus from 6.0 to 6.0.3</details>
+
 ## Supported YouTube Version
 <ul>
    <li><strong>Latest confirmed:</strong> <em>21.47.6</em></li>
