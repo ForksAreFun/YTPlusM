@@ -17,7 +17,7 @@
 </h3>
 
 <p align="center">
-   Fork this repo to build yourself YTPlus and MaxTube IPAs (with <a href="https://github.com/dayanch96/YTLite">YTPlus</a>. from 5.1 to 6.0, no 5.2) without DRM subscription/paywall or <a href="https://t.me/Mark02workshop_official">join my telegram channel</a> for updates, communications and pre-compiled releases.
+   Fork this repo to build yourself YTPlus and MaxTube IPAs (with <a href="https://github.com/dayanch96/YTLite">YTPlus</a>. from 5.1 to 6.0.3, no 5.2) without DRM subscription/paywall or <a href="https://t.me/Mark02workshop_official">join my telegram channel</a> for updates, communications and pre-compiled releases.
 </p>
 
 <p align="center">
@@ -255,6 +255,8 @@ Updated YTPlus from 6.0b2 to 6.0 stable (this should fix many of the issues you 
 
 • Added the number of the MaxTube version in the name of the IPA</details>
 
+<details><summary><strong>3.1 (November 28 2026)</strong></summary>
+Updated YTPlus from 6.0 to 6.0.3</details>
 ## Supported YouTube Version
 <ul>
    <li><strong>Latest confirmed:</strong> <em>21.47.6</em></li>
